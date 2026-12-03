@@ -1,8 +1,9 @@
 # Ex02 Django ORM Web Application
-## Date: 
-
+## Date:03/12/2026
+## name:Shiflin dhishani s
+## Ref no:26002292
 ## AIM
-To develop a Django application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM).
+To develop a Djang;3;33o application to manage an online food delivery platform like Zomato/Swiggy using Object Relational Mapping (ORM)cx.
 
 
 
@@ -25,8 +26,6 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
-
-
 
 ## OUTPUT
 
